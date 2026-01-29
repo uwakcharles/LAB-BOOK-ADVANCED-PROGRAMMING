@@ -1,0 +1,5 @@
+﻿  Average.cpp
+  main.cpp
+  Generating Code...
+main.obj : error LNK2005: main already defined in Average.obj
+C:\Users\769116\Source\Repos\AP-LAB-A-\x64\Debug\Floating Point Precision.exe : fatal error LNK1169: one or more multiply defined symbols found
